@@ -1,0 +1,21 @@
+# Dataset zips
+*.zip
+
+# Dataset directories
+data_src/
+combined/
+video_frames/
+
+# Ultralytics
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Environment
+.env
